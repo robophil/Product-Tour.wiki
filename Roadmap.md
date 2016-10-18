@@ -6,6 +6,8 @@
 
 - [ ] publish to bower
 
+- [x] publish to npm
+
 - [ ] Extra option for aligning each tour item to **left**, **center** or **right**.
 
 - [ ] Custom styling from css

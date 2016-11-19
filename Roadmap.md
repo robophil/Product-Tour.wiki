@@ -1,7 +1,8 @@
 ## 2.1.0 (December 2016)
 
 The goal of this release is to be able to allow user have more control everything.
-It would give room for the community to define new templates for the tour and all that.
+It would give room for the community to define new templates for the tour, customise theme and more.
+see the [2.1.0 branch](https://github.com/Robophil/Product-Tour/tree/2.1.0) for progress. Feel free to send a Pull Request.
 
 - [ ] multiple template that users can choose from and also room to create theirs
 

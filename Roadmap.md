@@ -1,4 +1,4 @@
-## 2.1.0 (December 2016)
+## 2.1.0 (August 29 2017)
 
 The goal of this release is to be able to allow user have more control everything.
 It would give room for the community to define new templates for the tour, customise theme and more.
